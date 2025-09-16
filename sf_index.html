@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+      }
+
+      body {
+        background-color: gray;
+      }
+
+      .container {
+        width: 980px;
+        background-color: white;
+        margin: auto;
+      }
+
+      main {
+        width: 650px;        float: left;
+        border-left: 3px solid lightgray;
+        padding-left: 20px;
+      }
+
+      aside {
+        width: 300px;
+        float: left;
+      }
+
+      aside ul li a {
+        display: block;
+        width: 250px;
+        margin: auto;
+        text-align: center;
+        padding: 20px 0;
+        border: 1px solid grey;
+        margin-bottom: 20px;
+      }
+
+      article {
+        width: 300px;
+        float: left;
+        margin-right: 20px;
+        margin-bottom: 20px;
+      }
+
+      article img {
+        width: 300px;
+        height: 200px;
+        object-fit: cover;
+        border: 1px solid #a9a3a3;
+        padding: 5px;
+      }
+
+      article p {
+        width: 100%;
+        text-align: justify;
+      }
+
+      .clear-fix {
+        clear: both;
+      }
+
+      ul li {
+        list-style: none;
+      }
+
+      nav ul {
+        width: 260px;
+        margin: auto;
+      }
+
+      nav ul li {
+        float: left;
+        display: block;
+        margin-right: 20px;
+      }
+
+      header h1 {
+        text-align: center;
+        padding: 20px;
+      }
+
+      nav {
+        padding: 10px;
+        background-color: lightgray;
+        margin-bottom: 20px;
+      }
+
+      footer {
+        padding: 20px;
+        background-color: black;
+      }
+
+      footer p {
+        text-align: center;
+        color: white;
+      }
+
+      @media (max-width: 600px) {
+        .container {
+          width: 80%;
+        }
+
+        main {
+          width: 100%;
+          float: none;
+          margin: auto;
+          padding-left: 0;
+          border-left: none;
+        }
+
+        aside {
+          width: 100%;
+          float: none;
+          margin: auto;
+        }
+
+        article {
+          width: 70%;
+          float: none;
+          margin: auto;
+          margin-bottom: 20px;
+        }
+
+        article p,
+        article img {
+          width: 100%;
+        }
+
+        article img {
+          padding: 0;
+          border: none;
+        }
+      }
+
+      @media (min-width: 601px) and (max-width: 1000px) {
+        .container {
+          width: 90%;
+        }
+
+        aside {
+          width: 20%;
+        }
+
+        main {
+          width: 75%;
+        }
+
+        aside ul li a {
+          width: 80%;
+        }
+
+        article {
+          width: 46%;
+          margin-right: 15px;
+        }
+
+        article img,
+        article p {
+          width: 100%;
+        }
+
+        article img {
+          border: none;
+          padding: 0;
+        }
+      }
+    </style>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contoh Media Query - Layout Konten</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>SITI FAUJIAH</h1>
+        <nav>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Gallery</a></li>
+            <li><a href="#">Contact</a></li>
+            <div class="clear-fix"></div>
+          </ul>
+        </nav>
+      </header>
+      <aside>
+        <ul>
+          <li><a href="#">Event</a></li>
+          <li><a href="#">Adds</a></li>
+          <li><a href="#">Product</a></li>
+          <div class="clear-fix"></div>
+        </ul>
+      </aside>
+      <main>
+        <article>
+          <img src="https://files.catbox.moe/h91ga2.jpg" alt="" />
+          <p>
+            Nama saya Siti Faujiah. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Illum quia sequi facilis illo dolores veritatis consectetur consequatur nemo, alias magnam voluptas? Corrupti unde eaque similique ipsam explicabo
+            maxime, quidem quis. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Illum quia sequi facilis illo dolores veritatis consectetur consequatur nemo, alias magnam voluptas? Corrupti unde eaque similique ipsam explicabo
+            maxime, quidem quis
+          </p>
+        </article>
+        <article>
+          <img src="https://files.catbox.moe/mhhakb.jpg" alt="" />
+          <p>
+            Saya SSiti Faujiah. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Illum quia sequi facilis illo dolores veritatis consectetur consequatur nemo, alias magnam voluptas? Corrupti unde eaque similique ipsam explicabo
+            maxime, quidem quis. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Illum quia sequi facilis illo dolores veritatis consectetur consequatur nemo, alias magnam voluptas? Corrupti unde eaque similique ipsam explicabo
+            maxime, quidem quis
+          </p>
+        </article>
+        <article>
+          <img src="https://files.catbox.moe/ragexs.jpg" alt="" />
+          <p>
+            Saya SSiti Faujiah. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Illum quia sequi facilis illo dolores veritatis consectetur consequatur nemo, alias magnam voluptas? Corrupti unde eaque similique ipsam explicabo
+            maxime, quidem quis. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Illum quia sequi facilis illo dolores veritatis consectetur consequatur nemo, alias magnam voluptas? Corrupti unde eaque similique ipsam explicabo
+            maxime, quidem quis
+          </p>
+        </article>
+        <div class="clear-fix"></div>
+      </main>
+
+      <div class="clear-fix"></div>
+      <footer>
+        <p>Hak Cipta &copy; Siti Faujiah 2025</p>
+      </footer>
+    </div>
+  </body>
+</html>
+`
